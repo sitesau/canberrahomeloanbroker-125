@@ -1,0 +1,29 @@
+{
+  "wheel_id": 1055,
+  "structure": "wheel",
+  "slug": "canberrahomeloanbroker-125",
+  "project": "mortgage-broker-canberra-pros-and-cons-0016eef7f0cf511d1ec95665",
+  "parent_t1_ref": "canberrahomeloanbroker-163",
+  "node_role": "feeder",
+  "money_target": "canberrahomeloanbroker.com.au",
+  "primary_kw": "mortgage broker canberra pros and cons",
+  "intended_url": "https://aumedia.neocities.org/mortgage-broker-canberra-pros-and-cons-0016eef7f0cf511d1ec95665/",
+  "tier": "T2",
+  "writeback_nonce": "938cc7b74893428f",
+  "links": [
+    {
+      "target_url": "https://sitesau.github.io/canberrahomeloanbroker-163/",
+      "anchor": "https://sitesau.github.io/canberrahomeloanbroker-163/",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "url"
+    },
+    {
+      "target_url": "https://sites-e470-2.web.app/mortgage-broker-canberra-what-to-expect-60620838d20276f4a58e92c/",
+      "anchor": "the related guide",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "generic"
+    }
+  ]
+}
